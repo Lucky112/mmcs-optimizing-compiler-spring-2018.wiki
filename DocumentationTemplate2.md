@@ -15,3 +15,5 @@
 ##### Исходные данные
 
 ##### Тестирование работы алгоритма
+
+Справочный материал по MarkDown для тех, у кого РКН заблокировал google: https://guides.github.com/features/mastering-markdown/
